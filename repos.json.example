@@ -1,0 +1,17 @@
+{
+  "description": "Sample configuration for batch Rails patch updates",
+  "repositories": [
+    {
+      "url": "https://github.com/your-org/rails-app-1",
+      "name": "app1"
+    },
+    {
+      "url": "https://github.com/your-org/rails-app-2",
+      "name": "app2"
+    },
+    {
+      "url": "https://github.com/your-org/rails-api",
+      "name": "api-service"
+    }
+  ]
+}
